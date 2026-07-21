@@ -1,0 +1,14 @@
+[
+  {
+    "label": "AI meal planner",
+    "prompt": "An AI meal planner that builds a week of dinners from what's already in your fridge and pantry, then generates a single consolidated grocery list for whatever's missing."
+  },
+  {
+    "label": "Habit streak tracker",
+    "prompt": "A minimalist habit tracker where each habit is a single tap per day, streaks are the main visual, and missing a day resets the streak with a gentle nudge instead of guilt-tripping copy."
+  },
+  {
+    "label": "Freelance invoice tracker",
+    "prompt": "A freelancer tool that turns tracked hours into a branded invoice in one click, tracks which invoices are paid vs overdue, and sends a polite automatic reminder after 7 days unpaid."
+  }
+]
