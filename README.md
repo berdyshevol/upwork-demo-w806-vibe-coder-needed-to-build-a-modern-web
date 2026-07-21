@@ -1,5 +1,10 @@
 # IdeaForge
 
+## Live demo
+
+https://upwork-demo-w806-vibe-coder-needed.vercel.app
+
+
 Turns a plain-English product idea into a structured MVP spec card: one-line pitch, 3-5 core features, suggested screens, and a recommended tech stack.
 
 ## What this demonstrates
